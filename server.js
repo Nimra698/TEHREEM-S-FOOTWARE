@@ -44,7 +44,7 @@ const server = http.createServer((req, res) => {
   }
 
   // 4. Website ki Files Chalana (Frontend)
-  let filePath = path.join(__dirname, req.url === '/' ? 'Tehreem.html' : req.url);
+  let filePath = path.join(__dirname, req.url === '/' ? 'tehreem.html' : req.url);
   
   const ext = path.extname(filePath);
   let contentType = 'text/html';
